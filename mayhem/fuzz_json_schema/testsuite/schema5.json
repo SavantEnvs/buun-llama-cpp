@@ -1,0 +1,1 @@
+{"allOf": [{"type": "object", "properties": {"a": {"type": "string", "minLength": 2}}}, {"properties": {"b": {"type": "array", "prefixItems": [{"type": "integer"}]}}}]}
