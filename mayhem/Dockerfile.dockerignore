@@ -1,0 +1,6 @@
+# Per-Dockerfile ignore file (BuildKit uses it instead of the upstream .dockerignore, which drops
+# models/* — the chat templates and vocab GGUFs the build and the harnesses read — and .git history).
+build*/
+mayhem/build-fuzz/
+mayhem/build-tests/
+mayhem/out/

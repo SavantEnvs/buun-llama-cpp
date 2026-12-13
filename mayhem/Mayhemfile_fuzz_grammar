@@ -1,0 +1,11 @@
+project: savantenvs/buun-llama-cpp
+target: fuzz_grammar
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_grammar/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_grammar
+    libfuzzer: true
+    timeout: 10

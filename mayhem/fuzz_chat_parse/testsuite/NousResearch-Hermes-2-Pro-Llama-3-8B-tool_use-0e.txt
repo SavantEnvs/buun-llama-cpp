@@ -1,0 +1,3 @@
+<tool_call>
+{"name": "python", "arguments": {"code": "print(1)"}}
+</tool_call>

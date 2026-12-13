@@ -1,0 +1,11 @@
+project: savantenvs/buun-llama-cpp
+target: fuzz_json_schema
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_json_schema/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_json_schema
+    libfuzzer: true
+    timeout: 10
